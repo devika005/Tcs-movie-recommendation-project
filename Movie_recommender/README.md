@@ -1,4 +1,4 @@
-# 🎬 CineMatch — Smart Movie Recommender
+# 🎬 NextWatch AI — Smart Movie Recommender
 ### Artificial Intelligence Project · 90 Hours
 
 > A web-based AI application that recommends movies using **Content-Based Filtering**
